@@ -9,8 +9,10 @@
     "enabled": true
   },
   "assets": {
-    "directory": ".",
-    "binding": "ASSETS"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "404-page"
   },
   "routes": [
     {
@@ -18,6 +20,10 @@
       "custom_domain": true
     }
   ],
+  "vars": {
+    "ACCESS_TEAM_DOMAIN": "holy-math-4334.cloudflareaccess.com",
+    "ACCESS_AUD": "60635f2b53324b6e9e70cf3122746ec24533f21ba77a88facace3833706890ee"
+  },
   "kv_namespaces": [
     {
       "binding": "SHORTLINKS",
