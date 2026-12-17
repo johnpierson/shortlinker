@@ -7,6 +7,10 @@ const STARTER_LINKS = {
     url: "https://www.tesla.com/referral/john269537",
     label: "Tesla referral",
   },
+  starlink: {
+    url: "https://starlink.com/?referral=RC-DF-17014955-90312-93&app_source=share",
+    label: "Starlink Referral",
+  },
   github: {
     url: "https://github.com/johnpierson",
     label: "GitHub",

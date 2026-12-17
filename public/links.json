@@ -18,5 +18,10 @@
     "slug": "linkedin",
     "url": "https://www.linkedin.com/in/johntpierson/",
     "label": "LinkedIn"
+  },
+  {
+    "slug": "starlink",
+    "url": "https://starlink.com/?referral=RC-DF-17014955-90312-93&app_source=share",
+    "label": "Starlink Referral"
   }
 ]
